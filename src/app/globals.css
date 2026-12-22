@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --canvas-bg: #F6F5F0;
+  --surface-card: #FFFFFF;
+  --surface-subtle: #EFECE4;
+  --ink-primary: #111827;
+  --ink-muted: #57534E;
+  --brand-emerald: #065F46;
+  --brand-emerald-bright: #059669;
+  --brand-solar: #EA580C;
+  --border-warm: #E5E0D5;
+}
+
+html,
+body {
+  background-color: var(--canvas-bg);
+  color: var(--ink-primary);
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Sunlit Warm Alabaster Backdrop (Clean Editorial Energy Look) */
+.bg-sunlit-canvas {
+  background-color: #F6F5F0;
+  background-image:
+    radial-gradient(circle at 12% 0%, rgba(5, 150, 105, 0.08), transparent 42%),
+    radial-gradient(circle at 88% 4%, rgba(234, 88, 12, 0.07), transparent 40%),
+    radial-gradient(rgba(120, 113, 108, 0.12) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 28px 28px;
+}
+
+/* Clean Elevated Architectural Card */
+.studio-card {
+  background: #FFFFFF;
+  border: 1px solid #E6E2D8;
+  box-shadow: 0 6px 24px -10px rgba(17, 24, 39, 0.08);
+}
+
+.studio-card-featured {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F2FBF7 100%);
+  border: 1.5px solid #059669;
+  box-shadow: 0 12px 32px -12px rgba(6, 95, 70, 0.18);
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #EFECE4;
+}
+::-webkit-scrollbar-thumb {
+  background: #C7C2B5;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #059669;
+}
